@@ -6,3 +6,4 @@ M.S. Computer Science and Engineering @ UCSC
 - Playing with local AI
 - Open source contributor
 
+[Linkedin](https://www.linkedin.com/in/marcoafrank/) - [Website](https://mrpologit.github.io/) - [Youtube](https://www.youtube.com/@MrPolo-ch8iv)
