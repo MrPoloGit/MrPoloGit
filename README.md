@@ -1,7 +1,7 @@
 # Marco Frank
 
-M.S. Computer Science and Engineering @ UCSC
-
+- Researcher @ HSC
+- M.S. Computer Science and Engineering @ UCSC
 - FPGA, ASIC, and VLSI
 - Computer Architecture
 - Open source contributor
